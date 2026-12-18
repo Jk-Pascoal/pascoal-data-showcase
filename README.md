@@ -35,7 +35,7 @@ flowchart LR
     D --> E
 ```
 
-**Demonstração visual interativa:** [arquivo HTML autônomo](docs/index.html) — baixe e abra no navegador para editar atributos, comparar decisões e exportar evidências; não requer servidor.
+**[Abrir demonstração interativa online (Vercel)](https://pascoal-data-showcase.vercel.app)** — edite atributos, compare decisões, exporte evidências e explore o benchmark CATMAT. Também disponível como [arquivo HTML autônomo](docs/index.html) para uso offline.
 
 **Executar a triagem com Python 3.11+ (somente biblioteca padrão):**
 
