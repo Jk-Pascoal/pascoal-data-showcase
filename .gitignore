@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+case_catmat/data/
+case_catmat/results.local.json

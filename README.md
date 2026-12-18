@@ -35,11 +35,13 @@ flowchart LR
     D --> E
 ```
 
-**Executar com Python 3.11+ (somente biblioteca padrão):**
+**Demonstração visual interativa:** [arquivo HTML autônomo](docs/index.html) — baixe e abra no navegador para editar atributos, comparar decisões e exportar evidências; não requer servidor.
+
+**Executar a triagem com Python 3.11+ (somente biblioteca padrão):**
 
 ```bash
 python demo/triage.py
-python -m unittest discover -s tests -v
+python -m unittest discover -s tests -p test_triage.py -v
 ```
 
 - [Dados fictícios](demo/materials.csv): oito casos construídos manualmente.
@@ -49,6 +51,22 @@ python -m unittest discover -s tests -v
 
 [![Demo tests](https://github.com/Jk-Pascoal/pascoal-data-showcase/actions/workflows/ci.yml/badge.svg)](https://github.com/Jk-Pascoal/pascoal-data-showcase/actions/workflows/ci.yml)
 
+## Case com dados públicos reais / Public-data benchmark
+
+[Classificação de grupos do CATMAT](case_catmat/README.md) — 1.596 registros históricos de rolamentos/mancais, bombas/compressores e válvulas, extraídos de um espelho público de 2018 com revisão e hashes fixados.
+
+| Método | F1 macro | Acurácia |
+|---|---:|---:|
+| Baseline majoritário | 18,02% | 37,03% |
+| Palavras-chave | 88,83% | 88,72% |
+| TF-IDF + regressão logística | 95,48% | 95,36% |
+
+Validação agrupada por PDM e descrição idêntica em cinco folds. São resultados **do experimento independente**, não de um benchmark do núcleo privado. Rótulos cadastrais históricos, sem garantia de generalização.
+
+- [Proveniência, método e limites](case_catmat/README.md)
+- [Código de reprodução](case_catmat/evaluate.py)
+- [Resultado JSON](case_catmat/results.json)
+
 ## Development status
 
 A structural proof of concept has demonstrated synthetic CSV ingestion, catalog diagnostics, report integrity verification and read-only triage. Operational interfaces and technical sufficiency validation are under development and evaluation.
@@ -57,7 +75,7 @@ Industrial-scale performance, production readiness and end-to-end human acceptan
 
 ## Public showcase
 
-This repository presents a conceptual overview and a standalone synthetic demonstration. The implementation and internal engineering records are maintained separately. No customer data or proprietary implementation is distributed here.
+This repository presents a conceptual overview, a standalone synthetic demonstration and an independent historical public-data benchmark. The implementation and internal engineering records are maintained separately. No customer data or proprietary implementation is distributed here.
 
 ## Português
 
