@@ -1,0 +1,173 @@
+{
+  "dataset": "CATMAT historical public mirror (2018-10-01/02)",
+  "source_revision": "6f5831473e3c52d4434658b4ebd2ab63bac6f758",
+  "source_hashes": {
+    "31": "bcc8b73e63d4b14f008da51c0619a06bad9b55b8",
+    "43": "bb25e0615995dcd0a67c3feefe39343d01d67fb1",
+    "48": "b2df91382b17269a38f957c54385d3770c8c8211"
+  },
+  "records": 1596,
+  "support": {
+    "31": 477,
+    "43": 528,
+    "48": 591
+  },
+  "status": {
+    "Ativo": 1459,
+    "Inativo": 137
+  },
+  "unique_normalized_descriptions": 1584,
+  "unique_pdms": 241,
+  "connected_groups": 239,
+  "classes_in_order": [
+    "31",
+    "43",
+    "48"
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "train": 1185,
+      "test": 411,
+      "test_support": {
+        "31": 188,
+        "43": 105,
+        "48": 118
+      },
+      "model_macro_f1": 0.990185
+    },
+    {
+      "fold": 2,
+      "train": 1225,
+      "test": 371,
+      "test_support": {
+        "31": 148,
+        "43": 105,
+        "48": 118
+      },
+      "model_macro_f1": 0.967331
+    },
+    {
+      "fold": 3,
+      "train": 1325,
+      "test": 271,
+      "test_support": {
+        "31": 47,
+        "43": 106,
+        "48": 118
+      },
+      "model_macro_f1": 0.970727
+    },
+    {
+      "fold": 4,
+      "train": 1325,
+      "test": 271,
+      "test_support": {
+        "31": 47,
+        "43": 106,
+        "48": 118
+      },
+      "model_macro_f1": 0.994851
+    },
+    {
+      "fold": 5,
+      "train": 1324,
+      "test": 272,
+      "test_support": {
+        "31": 47,
+        "43": 106,
+        "48": 119
+      },
+      "model_macro_f1": 0.836472
+    }
+  ],
+  "seed": 42,
+  "metrics": {
+    "majority": {
+      "accuracy": 0.370301,
+      "macro_f1": 0.180155,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          477
+        ],
+        [
+          0,
+          0,
+          528
+        ],
+        [
+          0,
+          0,
+          591
+        ]
+      ]
+    },
+    "keywords": {
+      "accuracy": 0.887218,
+      "macro_f1": 0.888272,
+      "confusion_matrix": [
+        [
+          469,
+          0,
+          8
+        ],
+        [
+          0,
+          356,
+          172
+        ],
+        [
+          0,
+          0,
+          591
+        ]
+      ]
+    },
+    "tfidf_logistic": {
+      "accuracy": 0.953634,
+      "macro_f1": 0.954772,
+      "confusion_matrix": [
+        [
+          471,
+          6,
+          0
+        ],
+        [
+          4,
+          470,
+          54
+        ],
+        [
+          0,
+          10,
+          581
+        ]
+      ]
+    }
+  },
+  "selective_review": [
+    {
+      "threshold": 0.6,
+      "coverage": 0.899749,
+      "suggested": 1436,
+      "review": 160,
+      "suggestion_accuracy": 0.988858
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.633459,
+      "suggested": 1011,
+      "review": 585,
+      "suggestion_accuracy": 1.0
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.300125,
+      "suggested": 479,
+      "review": 1117,
+      "suggestion_accuracy": 1.0
+    }
+  ]
+}
