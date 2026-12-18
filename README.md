@@ -22,6 +22,33 @@ flowchart LR
     C --> D[Specialist evaluation]
 ```
 
+## Demonstração pública independente / Independent public demo
+
+A demonstração educacional abaixo ilustra a diferença entre liberar automaticamente um registro por haver descrição e encaminhá-lo para revisão com motivos verificáveis. Não reproduz algoritmos, taxonomias, parâmetros, arquitetura interna nem código do Pascoal Data.
+
+```mermaid
+flowchart LR
+    A[Exemplo sintético] --> B{Atributos demonstrativos}
+    B -->|Faltantes ou inconsistentes| C[Revisão com motivos]
+    B -->|Presentes| D[Pronto para análise humana]
+    C --> E[Especialista]
+    D --> E
+```
+
+**Executar com Python 3.11+ (somente biblioteca padrão):**
+
+```bash
+python demo/triage.py
+python -m unittest discover -s tests -v
+```
+
+- [Dados fictícios](demo/materials.csv): oito casos construídos manualmente.
+- [Implementação independente](demo/triage.py): regras deliberadamente simples, sem integração com o produto.
+- [Testes](tests/test_triage.py): omissão de atributos, ausência de aprovação automática e avaliação comparativa.
+- [Caso de portfólio](CASE.md): problema, abordagem, resultado e limites.
+
+[![Demo tests](https://github.com/Jk-Pascoal/pascoal-data-showcase/actions/workflows/ci.yml/badge.svg)](https://github.com/Jk-Pascoal/pascoal-data-showcase/actions/workflows/ci.yml)
+
 ## Development status
 
 A structural proof of concept has demonstrated synthetic CSV ingestion, catalog diagnostics, report integrity verification and read-only triage. Operational interfaces and technical sufficiency validation are under development and evaluation.
@@ -30,7 +57,7 @@ Industrial-scale performance, production readiness and end-to-end human acceptan
 
 ## Public showcase
 
-This repository presents selected conceptual architecture, synthetic demonstrations and project milestones. The implementation and internal engineering records are maintained separately. No customer data or proprietary implementation is distributed here.
+This repository presents a conceptual overview and a standalone synthetic demonstration. The implementation and internal engineering records are maintained separately. No customer data or proprietary implementation is distributed here.
 
 ## Português
 
