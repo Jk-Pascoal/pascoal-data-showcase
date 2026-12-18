@@ -1,0 +1,9 @@
+id,description,family,material,standard,size,pressure_class,expected
+D01,Valve gate 2 inch class 150,VALVE,steel,example-standard,2 in,150,READY_FOR_SPECIALIST
+D02,Valve gate 2 inch,VALVE,steel,example-standard,2 in,,REVIEW
+D03,Pipe carbon steel 4 inch,PIPE,carbon steel,example-standard,4 in,,READY_FOR_SPECIALIST
+D04,Pipe 4 inch,PIPE,,example-standard,4 in,,REVIEW
+D05,Bolt M12 steel,BOLT,steel,,M12,,REVIEW
+D06,Bolt M12 steel with standard,BOLT,steel,example-standard,M12,,READY_FOR_SPECIALIST
+D07,Pipe 4 inch class 150,PIPE,steel,example-standard,4 in,150,REVIEW
+D08,Valve generic,VALVE,,,,,REVIEW
